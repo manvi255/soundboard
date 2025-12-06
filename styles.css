@@ -1,0 +1,137 @@
+body {
+  background: #ffeef7;
+  font-family: "Poppins", Arial, sans-serif;
+  margin: 0;
+  padding: 40px;
+  text-align: center;
+  color: #5c3b47;
+}
+
+h1 {
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #e05290;
+  letter-spacing: 1px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 170px);
+  gap: 26px;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+.btn {
+  border: none;
+  cursor: pointer;
+  background: radial-gradient(circle at 30% 30%, #ffd6e8, #f8a9c9);
+  color: #5c3b47;
+  font-size: 1.05rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(240, 120, 165, 0.35);
+  transition: transform 0.12s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+
+.btn.square {
+  width: 150px;
+  height: 150px;
+  border-radius: 16px;
+}
+
+
+.btn.circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+}
+
+
+.btn.rectangle {
+  width: 190px;
+  height: 110px;
+  border-radius: 18px;
+}
+
+
+.btn.star {
+  width: 160px;
+  height: 160px;
+  border-radius: 0; 
+  clip-path: polygon(
+    50% 0%,
+    63% 35%,
+    100% 38%,
+    72% 60%,
+    82% 100%,
+    50% 78%,
+    18% 100%,
+    28% 60%,
+    0% 38%,
+    37% 35%
+  );
+}
+
+
+.btn:hover {
+  transform: scale(1.06);
+  box-shadow: 0 10px 22px rgba(240, 120, 165, 0.4);
+}
+
+.btn:active {
+  transform: scale(0.95);
+}
+
+
+.settings {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.settings label {
+  font-size: 0.9rem;
+  color: #8a5c68;
+}
+
+
+input[type="range"] {
+  accent-color: #e05290;
+}
+
+
+.mute {
+  padding: 8px 18px;
+  border: none;
+  background: #f8a9c9;
+  border-radius: 20px;
+  cursor: pointer;
+  color: #5c3b47;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.15s;
+}
+
+.mute:hover {
+  background: #f27fb0;
+  transform: scale(1.05);
+}
+
+.mute.active {
+  background: #e05290;
+  color: white;
+}
+
+@media (max-width: 500px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+
+  
